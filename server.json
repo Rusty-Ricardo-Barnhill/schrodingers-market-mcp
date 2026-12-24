@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
+  "title": "Schr\u00f6dinger's Market",
+  "description": "Air-gapped MCP server for NY Fed liquidity, SEC EDGAR catalysts, regime states, and options math.",
+  "version": "2.1.0",
+  "repository": {
+    "url": "https://github.com/Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://docs.schrodingersmarket.com/api/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.schrodingersmarket.com/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "03_Architect API key generated at https://www.schrodingersmarket.com/operators-terminal/",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
