@@ -1,6 +1,6 @@
 # Autonomous AI Agent Prompt Recipes (Claude Desktop & Cursor)
 
-Once connected to `https://api.schrodingersmarket.com/sse` via MCP, paste any of the prompts below into Claude Desktop or Cursor. Your agent will autonomously chain multiple tools and return a structured briefing.
+Once connected to `https://api.schrodingersmarket.com/mcp` via MCP, paste any of the prompts below into Claude Desktop or Cursor. Your agent will autonomously chain multiple tools and return a structured briefing.
 
 ---
 

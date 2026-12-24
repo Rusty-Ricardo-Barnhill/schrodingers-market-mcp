@@ -1,11 +1,14 @@
 # Schrödinger's Market — Official MCP Server & Market Microstructure Toolkit
 
+[![Schrödinger's Market MCP connector](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market/badges/score.svg)](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market)
+
+
 [![API Status](https://img.shields.io/badge/API-Commercial%20Air--Gapped-00f0ff?style=flat-square)](https://api.schrodingersmarket.com/)
 [![Protocol](https://img.shields.io/badge/MCP-SSE%20Ready-b026ff?style=flat-square)](https://docs.schrodingersmarket.com/api/mcp/)
 [![Docs](https://img.shields.io/badge/Docs-Institutional%20V2.2-22c55e?style=flat-square)](https://docs.schrodingersmarket.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](LICENSE)
 
-Connect **Claude Desktop**, **Cursor**, or any Python/TypeScript workflow directly to **Schrödinger's Market** via **Model Context Protocol (MCP SSE)** and **REST**.
+Connect **Claude Desktop**, **Cursor**, or any Python/TypeScript workflow directly to **Schrödinger's Market** via **Model Context Protocol (MCP Streamable HTTP)** and **REST**.
 
 This repository contains ready-to-paste MCP client configurations, zero-dependency Python quickstart scripts, autonomous agent prompt recipes, and a standalone **SHA-256 hash-chain verifier** for auditing our daily point-in-time market regime seals.
 
@@ -32,7 +35,7 @@ Most financial APIs either drown AI agents in noisy raw quotes or rely on static
 | :--- | :--- | :--- |
 | **Main Market Radar** | https://www.schrodingersmarket.com | Plain-English dashboards for all 63 stocks, SEC alerts, Fed cash flows, and daily Trade-or-Wait logs. |
 | **Institutional Docs** | https://docs.schrodingersmarket.com | Empirical 3-year OPEX study (`0-for-16` when VIX `< 16`), Vanna-to-Charm unwind physics, 5 production options data hygiene traps, and [`/llms.txt`](https://docs.schrodingersmarket.com/llms.txt). |
-| **Live API & MCP Gateway** | https://api.schrodingersmarket.com | Dual-mode HTML/JSON root gateway, Swagger UI (`/docs`), Health (`/health`), REST (`/api/v1/*`), and MCP SSE (`/sse`). |
+| **Live API & MCP Gateway** | https://api.schrodingersmarket.com | Dual-mode HTML/JSON root gateway, Swagger UI (`/docs`), Health (`/health`), REST (`/api/v1/*`), and MCP Streamable HTTP (`/sse`). |
 
 ---
 
@@ -52,7 +55,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS)
       "args": [
         "-y",
         "mcp-remote",
-        "https://api.schrodingersmarket.com/sse",
+        "https://api.schrodingersmarket.com/mcp",
         "--header",
         "X-API-Key: aegis_your_private_key_here"
       ]
@@ -69,7 +72,7 @@ Add to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
 {
   "mcpServers": {
     "schrodingers-market": {
-      "url": "https://api.schrodingersmarket.com/sse",
+      "url": "https://api.schrodingersmarket.com/mcp",
       "headers": {
         "X-API-Key": "aegis_your_private_key_here"
       }

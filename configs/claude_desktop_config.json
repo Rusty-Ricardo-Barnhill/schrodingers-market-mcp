@@ -5,7 +5,7 @@
       "args": [
         "-y",
         "mcp-remote",
-        "https://api.schrodingersmarket.com/sse",
+        "https://api.schrodingersmarket.com/mcp",
         "--header",
         "X-API-Key: aegis_your_private_key_here"
       ]
