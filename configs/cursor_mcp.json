@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "schrodingers-market": {
+      "url": "https://api.schrodingersmarket.com/sse",
+      "headers": {
+        "X-API-Key": "aegis_your_private_key_here"
+      }
+    }
+  }
+}

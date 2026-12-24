@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "schrodingers-market": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.schrodingersmarket.com/sse",
+        "--header",
+        "X-API-Key: aegis_your_private_key_here"
+      ]
+    }
+  }
+}
