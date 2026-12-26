@@ -11,7 +11,6 @@
 
 > **Outgrown flaky `yfinance` scrapers?** Connect ChatGPT, Claude Web, Claude Desktop, or Cursor IDE in 60 seconds. Inspect live commercial-clean outputs at [schrodingersmarket.com/start-here/](https://www.schrodingersmarket.com/start-here/), start a **7-day free trial**, or sample pay-per-call via **Glama Router**.
 
-*(Note: Schrödinger's Market is an independent quantitative market-structure telemetry platform and is unrelated to Schrödinger, Inc., `NASDAQ: SDGR`.)*
 
 ---
 
