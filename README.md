@@ -1,91 +1,63 @@
-# Schrödinger's Market MCP Server (`v2.1.0`)
+# Schrödinger's Market — Official Aegis MCP Server & Quantitative Market Structure Toolkit
 
-**Institutional Market Structure. Cryptographically Verified.**
+[![Schrödinger's Market MCP connector](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market/badges/score.svg)](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market)
 
-[![Glama Grade A](https://img.shields.io/badge/Glama-Grade%20A%20(5%2F5%20Semantics)-10b981)](https://glama.ai/mcp/connectors/io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp)
-[![Transport](https://img.shields.io/badge/MCP%20Transport-Streamable%20HTTP-00f0ff)](https://docs.schrodingersmarket.com/api/mcp/)
-[![Auth](https://img.shields.io/badge/Auth-OAuth%202.1%20%2B%20PKCE%20%7C%20X--API--Key-b026ff)](https://docs.schrodingersmarket.com/api/auth/)
-[![Latency](https://img.shields.io/badge/Indexed%20REST-24.1%20ms%20p50-22c55e)](https://docs.schrodingersmarket.com/api/rest/)
+[![Version](https://img.shields.io/badge/Release-v2.2.0%20(9%20Tools)-00f0ff?style=flat-square)](https://api.schrodingersmarket.com/health)
+[![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-b026ff?style=flat-square)](https://docs.schrodingersmarket.com/api/mcp/)
+[![Docs](https://img.shields.io/badge/Docs-Inside%20the%20Aegis-22c55e?style=flat-square)](https://docs.schrodingersmarket.com/start/inside-the-aegis/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](LICENSE)
 
-**Schrödinger's Market** is built for systematic traders, quant developers, and AI-native finance builders who need institutional market structure without five-figure legacy terminals. We deliver audit-grade, OPRA-compliant derived options telemetry, NY Fed repo plumbing, and SEC EDGAR dilution surveillance. Every point-in-time snapshot is cryptographically sealed with a SHA-256 hash. All data is served natively to both human desks and AI agents via OAuth 2.1 MCP and REST APIs.
+Connect **ChatGPT**, **Claude**, **Cursor IDE**, or **Python** directly to **Schrödinger's Market** over **Model Context Protocol (MCP Streamable HTTP)** and **sub-25 ms REST**.
 
-> **Outgrown flaky `yfinance` scrapers?** Connect ChatGPT, Claude Web, Claude Desktop, or Cursor IDE in 60 seconds. Inspect live commercial-clean outputs at [schrodingersmarket.com/start-here/](https://www.schrodingersmarket.com/start-here/), start a **7-day free trial**, or sample pay-per-call via **Glama Router**.
-
-
----
-
-## Why Schrödinger's Market MCP
-
-Most open-source financial MCP servers wrap brittle HTML scrapers, return noisy stock quotes, leak look-ahead bias into historical tables, or expose builders to raw OPRA redistribution liability ($1,500–$2,000/mo non-display fees). Legacy enterprise terminals cost $25,000+ per year.
-
-Schrödinger's Market owns the verifiable middle:
-
-* **Options & OPEX Structure (63 Liquid Nodes / 8 Macroeconomic Sleeves):** Two-way dealer positioning regimes (`VANNA_DRIFT`, `DIRECTIONAL_UNWIND`), 30-day OPEX-cycle Desk Posture, and quarterly JP Morgan Collar Trade (`JHEQX`) resets. Air-gapped derived analytics stay strictly within OPRA market data policy boundaries.
-* **NY Fed Repo Plumbing (8:00 a.m. ET Release):** Automated `SOFR–IORB` spreads, 99th-percentile tail funding stress, Standing Repo Facility (`SRF`) draws, and `ON RRP` balances.
-* **SEC EDGAR Dilution Sentinel:** Real-time surveillance of Form `424B5` ATM equity offerings, Form `S-3ASR` automatic shelf registrations (separated from active dilution to eliminate false alarms), 1/3 public-float baby-shelf caps, Form `8-K` shocks, and discretionary Form `4` insider buys.
-* **Cryptographic Point-in-Time Provenance:** Daily `16:35 ET` snapshots seal into `manifest.sha256` and `chain_ledger.jsonl` (Genesis `2026-12-18`). Silent historical edits and look-ahead bias are mathematically impossible.
-* **Production Latency:** Sub-25 ms indexed query latency (`24.1 ms` p50 on `/api/v1/regime-state`) over Streamable HTTP (`/mcp`). Legacy `/sse` transport is retired.
+Powered by the air-gapped **Aegis synthesis engine**—delivering **9 structured, Glama Grade A tools** spanning OCC-verified options positioning regimes, a 5-state **Bayesian Hidden Markov Model (HMM)** for macro regime detection, weekly **Merton Jump-Diffusion** overnight gap calibration, **NY Fed SOFR–IORB** repo plumbing, **SEC EDGAR Form 424B5 / S-3ASR** dilution surveillance, and deterministic Black-Scholes / Fractional Kelly math.
 
 ---
 
-## Available MCP Tools (7 Structured Tools · 5/5 Parameter Semantics)
+## Inside the Aegis: Institutional Positioning. Zero Tape Noise.
 
-| Tool Name | Domain Pillar | Deterministic Output |
+Most options tools treat financing boxes, multi-leg spreads, and unsettled intraday sweeps like real directional conviction. Inside our private vault, **Aegis** filters raw options noise before a single derived regime crosses the commercial boundary:
+
+1. **Options & Whale Filter (OCC Clearinghouse Parity):** Reconciles **75,000+ official OCC clearinghouse contracts daily** across **63 liquid U.S. equities and ETFs (8 macroeconomic sleeves)**, stripping carry boxes, multi-leg complex order book packages, HFT churn, and unsettled ghost sweeps (~1 in 3 raw sweeps purged as noise).
+2. **Bayesian 5-State Macro HMM & Systematic Cross-Asset Flows (`v2.2.0`):** Pure-NumPy Baum-Welch EM feeding an exact conjugate Dirichlet-Multinomial posterior (25,000 draws, 94% HDIs) paired with CTA moving-average distances, AI semiconductor dispersion, momentum-vs-min-vol pod degrossing, pension rebalance spreads, Yen carry momentum, and leveraged ETF EOD rebalance flags.
+3. **Empirical Merton Jump-Diffusion Overnight Risk (`v2.2.0`):** Weekly calibration isolating >3-sigma overnight gaps (`lambda_j`, `mu_j`, `sigma_j`, 1-year base volatility, and directional tail skew) across all 63 active nodes.
+4. **Freely Auditable Federal & Filing Plumbing:** Automated 8:00 a.m. ET **NY Fed** `SOFR–IORB` spreads, Standing Repo Facility (`SRF`), and `ON RRP` balances paired with real-time **SEC EDGAR** `Form 424B5`, `S-3ASR`, baby-shelf float caps, `Form 8-K`, and discretionary `Form 4` insider buys.
+5. **Cryptographic Point-in-Time Proof:** Every trading day at **16:35 ET**, commercial-clean derived outputs seal into an append-only **SHA-256 hash chain** (`chain_ledger.jsonl` / `manifest.sha256`), guaranteeing zero look-ahead bias.
+
+> **Air-Gapped Licensing Hygiene:** Raw exchange quotes, OPRA tick dumps, and raw sweep tapes never cross our commercial perimeter—eliminating $1,500–$2,000/mo in raw non-display exchange fees while preserving the purified positioning signal. Read the full specification in [**Inside the Aegis**](https://docs.schrodingersmarket.com/start/inside-the-aegis/).
+
+---
+
+## All 9 Commercial-Clean MCP Tools & REST Endpoints (`v2.2.0`)
+
+| MCP Tool | REST Endpoint | Description |
 | :--- | :--- | :--- |
-| `get_public_regime_state` | Options & OPEX | Two-way tactical triggers (`VANNA_DRIFT`, `DIRECTIONAL_UNWIND`), 30-day OPEX-cycle Desk Posture across 63 nodes, trailing 72h freshness, and latest SHA-256 verification seal. |
-| `get_fed_plumbing` | NY Fed Plumbing | Latest NY Fed `SOFR`, `SOFR–IORB` context, Standing Repo Facility (`SRF`) draws, and `ON RRP` balances sorted newest-first. |
-| `get_edgar_catalysts` | SEC EDGAR Dilution | Real-time Form `424B5` ATM equity offerings, `S-3ASR` automatic shelves, baby-shelf cap flags, `8-K` shocks, and discretionary Form `4` buys with SEC.gov links. |
-| `get_structural_calendar` | OPEX & Collars | Forward 60-day Tier-1 macro prints (`CPI`, `PCE`, `FOMC`, `NFP`), quarterly JP Morgan Collar Trade (`JHEQX`) resets, and Monthly / Quad Witching OPEX windows. |
-| `get_tracked_universe` | Core Catalog | Curated 63-ticker liquid U.S. equity and ETF universe organized across **8 macroeconomic sleeves** (`AVGO` & `ORCL` included). |
-| `compute_options_greeks` | Quant Physics | Deterministic Black-Scholes first- and second-order Greeks (`Delta`, `Gamma`, `Vega`, `Theta`, `Vanna`, `Charm`). |
-| `calculate_kelly_sizing` | Risk Math | Deterministic Fractional Kelly optimal bankroll sizing. |
+| `get_tracked_universe` | `GET /api/v1/universe` | Curated 63-ticker universe across **8 macroeconomic sleeves** (`sleeve` filter optional). |
+| `get_public_regime_state` | `GET /api/v1/regime-state` | Two-way positioning regimes (`VANNA_DRIFT`, `DIRECTIONAL_UNWIND`, `PIN_FARM`), 30-day OPEX Desk Posture, and latest SHA-256 seal. |
+| `get_macro_regime_state` | `GET /api/v1/macro-regime` | **NEW (v2.2.0):** 5-state Bayesian Macro HMM posteriors (94% HDIs + persistence) + derived cross-asset systematic flow flags (CTA DMAs, pod degrossing, pension spreads, leveraged ETP accel). |
+| `get_overnight_jump_profile` | `GET /api/v1/merton-jumps` | **NEW (v2.2.0):** Weekly-calibrated >3-sigma Merton Jump-Diffusion overnight gap frequency, mean gap %, jump volatility, and directional tail skew across 63 nodes. |
+| `get_fed_plumbing` | `GET /api/v1/plumbing` | Daily NY Fed `SOFR–IORB` spreads, Standing Repo Facility (`SRF`), and `ON RRP` liquidity tables. |
+| `get_edgar_catalysts` | `GET /api/v1/edgar` | Live SEC EDGAR `Form 424B5`, `S-3ASR`, `8-K`, and discretionary `Form 4` alerts with direct SEC.gov links. |
+| `get_structural_calendar` | `GET /api/v1/calendar` | Forward 60-day schedule of Tier-1 macro releases (`CPI`, `PCE`, `FOMC`, `NFP`), quarterly `JHEQX` collar resets, and Monthly/Quad OPEX windows. |
+| `compute_options_greeks` | `POST /api/v1/math/greeks` | Deterministic Black-Scholes first- and second-order Greeks (`Delta`, `Gamma`, `Vega`, `Theta`, `Rho`, `Vanna`, `Charm`, `Volga`). |
+| `calculate_kelly_sizing` | `POST /api/v1/math/kelly` | Deterministic Full & Fractional Kelly optimal capital allocation calculator. |
+
+**Point-in-Time Historical Archives (`03_Architect` REST):** `GET /api/v1/archive` and `GET /api/v1/archive/{trade_date}` return daily SHA-256 sealed JSON bundles for leak-free backtesting.
+
+Rate limit: **60 RPM** sliding window per `X-API-Key` (**sub-25 ms** indexed REST latency).
 
 ---
 
-## Verify Before Connecting
+## 60-Second Setup: OAuth 2.1 & Local MCP Clients
 
-* **Live AI Preview & Sandbox:** https://www.schrodingersmarket.com/start-here/
-* **SHA-256 Audit Ledger (14-Day Chain):** https://www.schrodingersmarket.com/audit/
-* **SEC EDGAR Dilution Radar:** https://www.schrodingersmarket.com/edgar-radar/
-* **Protocol Docs & `llms.txt`:** https://docs.schrodingersmarket.com/
-* **Interactive OpenAPI / Swagger UI:** https://api.schrodingersmarket.com/docs
+### Option 1: ChatGPT & Claude Web — 1-Click OAuth 2.1 (No API Key Required)
+Available on `02_Operator` ($79/mo) and `03_Architect` ($199/mo), with a **7-day free trial** via [schrodingersmarket.com/start-here/](https://www.schrodingersmarket.com/start-here/).
 
----
+1. Add Connector URL: `https://api.schrodingersmarket.com/mcp` (Authentication: **OAuth 2.1 + PKCE**, auto-discovered via `/.well-known/oauth-protected-resource`).
+2. Enter your Schrödinger's Market email and paste the 6-digit verification code.
+3. Run strictly read-only (`mcp:read`) market-structure queries directly in chat.
 
-## Quickstart
-
-### Track 1: ChatGPT & Claude Web — 1-Click OAuth 2.1 (`02_Operator` $79/mo · 7-Day Free Trial)
-
-No local scripts, JSON files, or static API keys required.
-
-1. Start a 7-day free trial at https://www.schrodingersmarket.com/start-here/.
-2. Add our hosted Streamable HTTP MCP endpoint inside ChatGPT or Claude Web Connectors:
-   `https://api.schrodingersmarket.com/mcp`
-3. Select **OAuth**, enter your account email on the consent screen, and paste the 6-digit OTP emailed to your inbox (RFC 9728 / RFC 8414 / PKCE S256 / CIMD).
-4. Optional: Link the private Telegram **Filing & Fed Radar** channel inside https://www.schrodingersmarket.com/operators-terminal/.
-
----
-
-### Track 2: Cursor IDE, Claude Desktop & Production REST (`03_Architect` $199/mo · 7-Day Free Trial)
-
-Built for automated research pipelines, point-in-time backtesting, and agentic IDEs. Retrieve your private `X-API-Key` inside https://www.schrodingersmarket.com/operators-terminal/.
-
-#### Cursor IDE (`.cursor/mcp.json`)
-
-```json
-{
-  "mcpServers": {
-    "schrodingers-market": {
-      "url": "https://api.schrodingersmarket.com/mcp",
-      "headers": {
-        "X-API-Key": "aegis_YOUR_ARCHITECT_KEY"
-      }
-    }
-  }
-}
-```
-
-#### Claude Desktop (`claude_desktop_config.json`)
+### Option 2: Claude Desktop (`configs/claude_desktop_config.json`)
+Grab your `03_Architect` `X-API-Key` (`aegis_...`) from [www.schrodingersmarket.com/operators-terminal/](https://www.schrodingersmarket.com/operators-terminal/).
 
 ```json
 {
@@ -97,42 +69,67 @@ Built for automated research pipelines, point-in-time backtesting, and agentic I
         "mcp-remote",
         "https://api.schrodingersmarket.com/mcp",
         "--header",
-        "X-API-Key: aegis_YOUR_ARCHITECT_KEY"
+        "X-API-Key: aegis_your_private_key_here"
       ]
     }
   }
 }
 ```
 
-#### Sub-25 ms REST API & Sealed Point-in-Time Historical Archives (`60 RPM`)
+### Option 3: Cursor IDE (`configs/cursor_mcp.json`)
 
-```bash
-# Indexed live regime telemetry (~24.1 ms p50)
-curl -s "https://api.schrodingersmarket.com/api/v1/regime-state" \
-  -H "X-API-Key: aegis_YOUR_ARCHITECT_KEY"
-
-# List all cryptographically sealed trade dates (Genesis 2026-12-18)
-curl -s "https://api.schrodingersmarket.com/api/v1/archive" \
-  -H "X-API-Key: aegis_YOUR_ARCHITECT_KEY"
-
-# Fetch a specific historical snapshot + SHA-256 seal.json receipt (zero look-ahead bias)
-curl -s "https://api.schrodingersmarket.com/api/v1/archive/2026-12-24" \
-  -H "X-API-Key: aegis_YOUR_ARCHITECT_KEY"
+```json
+{
+  "mcpServers": {
+    "schrodingers-market": {
+      "url": "https://api.schrodingersmarket.com/mcp",
+      "headers": {
+        "X-API-Key": "aegis_your_private_key_here"
+      }
+    }
+  }
+}
 ```
 
 ---
 
-## Example Agent Prompts
+## Live Platform Surfaces
 
-* *"Pull today's NY Fed SOFR–IORB spread, Standing Repo Facility usage, and ON RRP balance. Flag any quarter-end or tail-rate funding stress."*
-* *"Screen the 63-ticker universe for SEC Form 424B5 ATM equity offerings, S-3ASR shelf registrations, and Form 8-K shocks over the past 7 days."*
-* *"Return the current two-way OPEX-cycle regime posture, separate upside Vanna/Charm setups from directional unwinds, and verify the latest SHA-256 audit seal."*
+| Surface | URL | Purpose |
+| :--- | :--- | :--- |
+| **Live 6-Tab AI Sandbox** | https://www.schrodingersmarket.com/start-here/ | Test live Aegis regimes, Bayesian Macro HMM, Merton overnight jumps, EDGAR, and NY Fed telemetry before starting a 7-day trial. |
+| **SHA-256 Verification Ledger** | https://www.schrodingersmarket.com/audit/ | Public daily point-in-time hash chain sealed every trading day at 16:35 ET. |
+| **Inside the Aegis Docs** | https://docs.schrodingersmarket.com/start/inside-the-aegis/ | Complete architecture, daily ET cadence, quantitative methodology, and [`/llms.txt`](https://docs.schrodingersmarket.com/llms.txt). |
+| **Live API & MCP Gateway** | https://api.schrodingersmarket.com | Swagger OpenAPI UI (`/docs`), Health (`/health`), REST (`/api/v1/*`), and Streamable HTTP MCP (`/mcp`). |
 
 ---
 
-## Compliance, Security & Scope
+## Quickstart Scripts (Zero External Dependencies)
 
-* **OPRA Market Data Policy:** Runs strictly in `COMMERCIAL_CLEAN_AIRGAPPED` mode (`GET /health`). Zero raw OPRA quotes, exchange tick dumps, or VIX prints cross into commercial APIs or MCP outputs.
-* **Read-Only Security (`mcp:read`):** Self-contained OAuth 2.1 + PKCE with 1-hour JWT access tokens, 30-day rotating refresh tokens, and isolated static `X-API-Key` headers. Zero brokerage credentials or order-execution permissions.
-* **Pay-Per-Call Discovery:** Also available via **Glama Router** before committing to a monthly seat (`$79/mo` Operator or `$199/mo` Architect).
-* **Disclaimer:** Quantitative market surveillance and research telemetry only. Not personalized investment advice. See [Privacy Policy](https://www.schrodingersmarket.com/privacy/) and [Terms of Service](https://www.schrodingersmarket.com/terms/).
+```bash
+# 1. Public health check (no API key required)
+python3 examples/python_quickstart.py --public-only
+
+# 2. Full authenticated workflow (9 tools / REST endpoints)
+export AEGIS_API_KEY="aegis_your_private_key_here"
+python3 examples/python_quickstart.py
+
+# 3. Independently verify our SHA-256 point-in-time hash chain
+python3 examples/verify_sha256_chain.py --demo
+```
+
+---
+
+## Featured Technical Documentation (`docs.schrodingersmarket.com`)
+
+- [Inside the Aegis: OCC Parity, Noise Filtering & Air-Gap Architecture](https://docs.schrodingersmarket.com/start/inside-the-aegis/)
+- [3-Year Monthly OPEX Pinning & Decay Study (36 Cycles, 2024–2026)](https://docs.schrodingersmarket.com/microstructure/opex-dynamics/)
+- [Production Options Data Hygiene: 5 Traps Textbooks Never Mention](https://docs.schrodingersmarket.com/microstructure/data-hygiene/)
+- [Vanna-to-Charm Two-Stage Unwind Relay & Front-End Rates Gate](https://docs.schrodingersmarket.com/microstructure/vanna-charm-relay/)
+- [SHA-256 Hash-Chained Audit Ledger Specification](https://docs.schrodingersmarket.com/governance/sha256-audit/)
+
+---
+
+## Disclaimer
+
+Quantitative market research and educational telemetry only. Nothing in this repository or returned by `api.schrodingersmarket.com` constitutes personalized financial or investment advice.

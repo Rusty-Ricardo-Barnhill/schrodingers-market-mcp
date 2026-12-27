@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
-  "title": "Schr\u00f6dinger's Market",
-  "description": "Air-gapped MCP server for NY Fed liquidity, SEC EDGAR catalysts, regime states, and options math.",
-  "version": "2.1.0",
+  "title": "Schrödinger's Market",
+  "description": "Air-gapped Aegis MCP (9 tools): options regimes, Bayesian HMM, Merton jumps, NY Fed SOFR & EDGAR.",
+  "version": "2.2.0",
   "repository": {
     "url": "https://github.com/Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
     "source": "github"
@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "X-API-Key",
-          "description": "03_Architect API key generated at https://www.schrodingersmarket.com/operators-terminal/",
+          "description": "03_Architect API key generated at https://www.schrodingersmarket.com/operators-terminal/ (or connect via OAuth 2.1 in ChatGPT/Claude Web)",
           "isRequired": true,
           "isSecret": true
         }

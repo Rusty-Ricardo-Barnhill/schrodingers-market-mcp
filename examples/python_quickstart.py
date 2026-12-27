@@ -76,26 +76,34 @@ def main() -> int:
     print("   Plumbing keys:", list(plumbing.keys()))
 
     print("\n5) Fetching public regime state & latest SHA-256 audit seal...")
-    regime = api_call("GET", "/api/v1/regime", api_key=api_key)
+    regime = api_call("GET", "/api/v1/regime-state", api_key=api_key)
     print("   Regime keys:", list(regime.keys()))
 
     print("\n6) Computing stateless Black-Scholes first & second-order Greeks...")
     greeks = api_call(
         "POST",
-        "/api/v1/physics/greeks",
+        "/api/v1/math/greeks",
         api_key=api_key,
-        body={"spot": 580.0, "strike": 585.0, "tte_years": 0.00548, "iv": 0.19, "rate": 0.045, "option_type": "call"},
+        body={"spot": 580.0, "strike": 585.0, "tte": 0.00548, "iv": 0.19, "rate": 0.045, "put_call": "C"},
     )
     print("   Greeks:", greeks)
 
     print("\n7) Computing Half-Kelly optimal allocation (42% win rate, 3:1 payout)...")
     kelly = api_call(
         "POST",
-        "/api/v1/physics/kelly",
+        "/api/v1/math/kelly",
         api_key=api_key,
         body={"win_prob": 0.42, "payout_ratio": 3.0, "fractional_kelly": 0.5},
     )
     print("   Kelly:", kelly)
+
+    print("\n8) Fetching 5-state Bayesian Macro HMM & derived cross-asset plumbing...")
+    macro = api_call("GET", "/api/v1/macro-regime", api_key=api_key, params={"history_days": 3})
+    print("   Macro state:", (macro.get("bayesian_macro_hmm") or {}).get("dominant_state"))
+
+    print("\n9) Fetching weekly >3-sigma Merton overnight jump profiles...")
+    merton = api_call("GET", "/api/v1/merton-jumps", api_key=api_key, params={"sort_by": "jump_intensity", "limit": 5})
+    print("   Top jump leaders:", [x["ticker"] for x in (merton.get("profiles") or [])])
     return 0
 
 
