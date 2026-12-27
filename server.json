@@ -3,7 +3,7 @@
   "name": "io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
   "title": "Schrödinger's Market",
   "description": "Highest signal-to-noise market data MCP (9 tools): purified options, Fed repo, EDGAR & SHA-256.",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "repository": {
     "url": "https://github.com/Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
     "source": "github"
@@ -20,6 +20,15 @@
           "isRequired": true,
           "isSecret": true
         }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://www.schrodingersmarket.com/favicon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
       ]
     }
   ]
