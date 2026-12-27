@@ -1,4 +1,14 @@
-# Schrödinger's Market — Official Aegis MCP Server & Quantitative Market Structure Toolkit
+# Schrödinger's Market — Institutional Positioning. Zero Tape Noise.
+
+**Stop paying $25,000/year for legacy terminals—and stop feeding your AI brittle `yfinance` scrapers or noisy options sweeps where ~1 in 3 prints aren't even real directional bets.**
+
+Schrödinger's Market delivers the highest signal-to-noise market intelligence on Earth at the best price in the world (**$79–$199/mo**). Inside our air-gapped **Aegis engine**, we reconcile 75,000+ daily OCC clearinghouse contracts, purge carry-box and multi-leg noise, run Bayesian macro regime and >3-sigma overnight jump math, and fuse it with official 8:00 a.m. ET NY Fed repo plumbing and live SEC EDGAR filings—sealed every afternoon at 4:35 PM ET into an append-only **SHA-256 hash chain**.
+
+Whether you are a human operator in ChatGPT or Claude, a quant script hitting sub-25 ms JSON in Python, or an autonomous trading agent—if you transact for clean signal, you get institutional-grade answers in milliseconds.
+
+* **Test 6 Live Feeds Free (No Card):** [schrodingersmarket.com/start-here/](https://www.schrodingersmarket.com/start-here/)
+* **Verify Daily SHA-256 Proof:** [schrodingersmarket.com/audit/](https://www.schrodingersmarket.com/audit/)
+* **Questions on Compliance, Security, or Multi-Seat Alignment?** [Start a conversation →](https://www.schrodingersmarket.com/contact-us/)
 
 [![Schrödinger's Market MCP connector](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market/badges/score.svg)](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market)
 
