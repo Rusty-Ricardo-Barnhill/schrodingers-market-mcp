@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
   "title": "Schrödinger's Market",
-  "description": "Air-gapped Aegis MCP (9 tools): options regimes, Bayesian HMM, Merton jumps, NY Fed SOFR & EDGAR.",
+  "description": "Highest signal-to-noise market data MCP (9 tools): purified options, Fed repo, EDGAR & SHA-256.",
   "version": "2.2.0",
   "repository": {
     "url": "https://github.com/Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
