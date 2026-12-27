@@ -1,5 +1,12 @@
 # Schrödinger's Market — Institutional Positioning. Zero Tape Noise.
 
+[![Schrödinger's Market MCP connector](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market/badges/score.svg)](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market)
+
+[![Version](https://img.shields.io/badge/Release-v2.2.0%20(9%20Tools)-00f0ff?style=flat-square)](https://api.schrodingersmarket.com/health)
+[![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-b026ff?style=flat-square)](https://docs.schrodingersmarket.com/api/mcp/)
+[![Docs](https://img.shields.io/badge/Docs-Inside%20the%20Aegis-22c55e?style=flat-square)](https://docs.schrodingersmarket.com/start/inside-the-aegis/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](LICENSE)
+
 **Stop paying $25,000/year for legacy terminals—and stop feeding your AI brittle `yfinance` scrapers or noisy options sweeps where ~1 in 3 prints aren't even real directional bets.**
 
 Schrödinger's Market delivers the highest signal-to-noise market intelligence on Earth at the best price in the world (**$79–$199/mo**). Inside our air-gapped **Aegis engine**, we reconcile 75,000+ daily OCC clearinghouse contracts, purge carry-box and multi-leg noise, run Bayesian macro regime and >3-sigma overnight jump math, and fuse it with official 8:00 a.m. ET NY Fed repo plumbing and live SEC EDGAR filings—sealed every afternoon at 4:35 PM ET into an append-only **SHA-256 hash chain**.
@@ -9,13 +16,6 @@ Whether you are a human operator in ChatGPT or Claude, a quant script hitting su
 * **Test 6 Live Feeds Free (No Card):** [schrodingersmarket.com/start-here/](https://www.schrodingersmarket.com/start-here/)
 * **Verify Daily SHA-256 Proof:** [schrodingersmarket.com/audit/](https://www.schrodingersmarket.com/audit/)
 * **Questions on Compliance, Security, or Multi-Seat Alignment?** [Start a conversation →](https://www.schrodingersmarket.com/contact-us/)
-
-[![Schrödinger's Market MCP connector](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market/badges/score.svg)](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market)
-
-[![Version](https://img.shields.io/badge/Release-v2.2.0%20(9%20Tools)-00f0ff?style=flat-square)](https://api.schrodingersmarket.com/health)
-[![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-b026ff?style=flat-square)](https://docs.schrodingersmarket.com/api/mcp/)
-[![Docs](https://img.shields.io/badge/Docs-Inside%20the%20Aegis-22c55e?style=flat-square)](https://docs.schrodingersmarket.com/start/inside-the-aegis/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](LICENSE)
 
 Connect **ChatGPT**, **Claude**, **Cursor IDE**, or **Python** directly to **Schrödinger's Market** over **Model Context Protocol (MCP Streamable HTTP)** and **sub-25 ms REST**.
 
