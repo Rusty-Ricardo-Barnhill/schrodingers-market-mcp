@@ -2,6 +2,7 @@
 
 [![Schrödinger's Market MCP connector](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market/badges/score.svg)](https://glama.ai/mcp/connectors/com.schrodingersmarket.api/schroedingers-market)
 [![mcptry](https://mcptry.com/badge/io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp)](https://mcptry.com/servers/io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp)
+[![M8ven Score](https://m8ven.ai/badge/mcp/rusty-ricardo-barnhill/schrodingers-market-mcp)](https://m8ven.ai/mcp/rusty-ricardo-barnhill/schrodingers-market-mcp?s=readme)
 [![Version](https://img.shields.io/badge/Release-v2.2.0%20(9%20Tools)-00f0ff?style=flat-square)](https://api.schrodingersmarket.com/health)
 [![Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20OAuth%202.1-b026ff?style=flat-square)](https://docs.schrodingersmarket.com/api/mcp/)
 [![Docs](https://img.shields.io/badge/Docs-Inside%20the%20Aegis-22c55e?style=flat-square)](https://docs.schrodingersmarket.com/start/inside-the-aegis/)
