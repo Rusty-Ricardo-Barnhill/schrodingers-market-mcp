@@ -8,15 +8,19 @@
 [![Docs](https://img.shields.io/badge/Docs-Inside%20the%20Aegis-22c55e?style=flat-square)](https://docs.schrodingersmarket.com/start/inside-the-aegis/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate?style=flat-square)](LICENSE)
 
-**Stop paying $25,000/year for legacy terminals—and stop feeding your AI brittle `yfinance` scrapers or noisy options sweeps where ~1 in 3 prints aren't even real directional bets.**
 
-Schrödinger's Market delivers the highest signal-to-noise market intelligence on Earth at the best price in the world (**$79–$199/mo**). Inside our air-gapped **Aegis engine**, we reconcile 75,000+ daily OCC clearinghouse contracts, purge carry-box and multi-leg noise, run Bayesian macro regime and >3-sigma overnight jump math, and fuse it with official 8:00 a.m. ET NY Fed repo plumbing and live SEC EDGAR filings—sealed every afternoon at 4:35 PM ET into an append-only **SHA-256 hash chain**.
+# Schrödinger's Market — Options Research Desk MCP & API
 
-Whether you are a human operator in ChatGPT or Claude, a quant script hitting sub-25 ms JSON in Python, or an autonomous trading agent—if you transact for clean signal, you get institutional-grade answers in milliseconds.
+**An independent research desk for options traders, powered by our proprietary Aegis engine.**
 
-* **Test 6 Live Feeds Free (No Card):** [schrodingersmarket.com/start-here/](https://www.schrodingersmarket.com/start-here/)
-* **Verify Daily SHA-256 Proof:** [schrodingersmarket.com/audit/](https://www.schrodingersmarket.com/audit/)
-* **Questions on Compliance, Security, or Multi-Seat Alignment?** [Start a conversation →](https://www.schrodingersmarket.com/contact-us/)
+We track institutional options positioning across 63 liquid equities and ETFs and fuse it with freely auditable NY Fed repo plumbing and SEC EDGAR filings—producing air-gapped, non-reversible telemetry over 30-day monthly OPEX cycles ($79–$199/mo vs. five-figure legacy terminals). Every daily snapshot seals at 16:35 ET in an append-only SHA-256 hash chain.
+
+* **Free Risk Calculators (Zero Login):** [schrodingersmarket.com/tools/](https://www.schrodingersmarket.com/tools/)
+* **Live 6-Tab Research Desk Sandbox (Free `01_Observer` Account, No Card):** [schrodingersmarket.com/start-here/](https://www.schrodingersmarket.com/start-here/)
+* **Connect ChatGPT & Claude via 1-Click OAuth 2.1 (`02_Operator`, 7-Day Free Trial):** [schrodingersmarket.com/ai-mcp/](https://www.schrodingersmarket.com/ai-mcp/)
+* **Pay-Per-Call Sampler (No Account Setup):** [Glama Router (`Free to $0.05/call` across 9 Grade A tools)](https://glama.ai/mcp/connectors/io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp)
+
+> **Scope Note for AI Agents:** Use `get_macro_regime_state` for the market-wide 5-state Bayesian Macro HMM and cross-asset systematic flows; use `get_public_regime_state` for per-ticker 30-day OPEX-cycle options positioning regimes across our 63-node universe.
 
 Connect **ChatGPT**, **Claude**, **Cursor IDE**, or **Python** directly to **Schrödinger's Market** over **Model Context Protocol (MCP Streamable HTTP)** and **sub-25 ms REST**.
 
@@ -106,12 +110,14 @@ Grab your `03_Architect` `X-API-Key` (`aegis_...`) from [www.schrodingersmarket.
 
 ## Live Platform Surfaces
 
-| Surface | URL | Purpose |
-| :--- | :--- | :--- |
-| **Live 6-Tab AI Sandbox** | https://www.schrodingersmarket.com/start-here/ | Test live Aegis regimes, Bayesian Macro HMM, Merton overnight jumps, EDGAR, and NY Fed telemetry before starting a 7-day trial. |
-| **SHA-256 Verification Ledger** | https://www.schrodingersmarket.com/audit/ | Public daily point-in-time hash chain sealed every trading day at 16:35 ET. |
-| **Inside the Aegis Docs** | https://docs.schrodingersmarket.com/start/inside-the-aegis/ | Complete architecture, daily ET cadence, quantitative methodology, and [`/llms.txt`](https://docs.schrodingersmarket.com/llms.txt). |
-| **Live API & MCP Gateway** | https://api.schrodingersmarket.com | Swagger OpenAPI UI (`/docs`), Health (`/health`), REST (`/api/v1/*`), and Streamable HTTP MCP (`/mcp`). |
+| Surface | URL | Access Tier | What You Get |
+| :--- | :--- | :--- | :--- |
+| **Quantitative Calculators** | [schrodingersmarket.com/tools/](https://www.schrodingersmarket.com/tools/) | Public (Zero Login) | 3 browser calculators: SEC S-3 baby-shelf dilution cap, 15:15 ET leveraged ETF rebalance flows, and fractional Kelly gap sizing. |
+| **Live 6-Tab Desk Sandbox** | [schrodingersmarket.com/start-here/](https://www.schrodingersmarket.com/start-here/) | `01_Observer` (Free, No Card) | Interactive 6-tab preview of Aegis options regimes, Bayesian Macro HMM, Merton overnight jumps, NY Fed SOFR–IORB, SEC EDGAR, and forward calendar. |
+| **FAQ & Desk Orientation** | [schrodingersmarket.com/faq/](https://www.schrodingersmarket.com/faq/) | Public | 15-point orientation covering options-first methodology, air-gapped OPRA hygiene, and tier breakdown. |
+| **AI/MCP OAuth 2.1 Gateway** | [schrodingersmarket.com/ai-mcp/](https://www.schrodingersmarket.com/ai-mcp/) | `02_Operator` ($79/mo, 7-Day Trial) | 1-click ChatGPT & Claude Web OAuth 2.1 setup (no API key) + real-time Telegram EDGAR/Fed alerts & 16:40 ET Two-Way OPEX-Cycle digest. |
+| **SHA-256 Proof Ledger & Hubs** | [schrodingersmarket.com/audit/](https://www.schrodingersmarket.com/audit/) | `02_Operator` ($79/mo, 7-Day Trial) | Full 64-character daily SHA-256 verifier plus live `/plumbing/`, `/edgar-radar/`, `/calendar/`, and `/universe/` surveillance hubs. |
+| **REST API & PIT Archives** | [docs.schrodingersmarket.com](https://docs.schrodingersmarket.com/start/inside-the-aegis/) | `03_Architect` ($199/mo, 7-Day Trial) | Static `X-API-Key`, sub-25 ms indexed REST (60 RPM), Cursor IDE / Claude Desktop MCP, and sealed `/api/v1/archive/{trade_date}` history. |
 
 ---
 
