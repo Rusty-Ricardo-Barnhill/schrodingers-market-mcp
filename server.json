@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
   "title": "Schrödinger's Market",
-  "description": "Highest signal-to-noise market data MCP (9 tools): purified options, Fed repo, EDGAR & SHA-256.",
-  "version": "2.2.2",
+  "description": "Options research desk MCP (9 tools): purified options regimes, Macro HMM, Merton gaps, Fed & EDGAR.",
+  "version": "2.2.3",
   "repository": {
     "url": "https://github.com/Rusty-Ricardo-Barnhill/schrodingers-market-mcp",
     "source": "github"
